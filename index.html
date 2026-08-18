@@ -3,101 +3,164 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy - Work CountPad</title>
+  <meta name="description" content="Privacy Policy for the Work Count Pad Android application." />
+  <title>Privacy Policy | Work Count Pad</title>
   <style>
+    :root {
+      color-scheme: light;
+      --ink: #17212b;
+      --muted: #526171;
+      --accent: #2459a6;
+      --surface: #ffffff;
+      --page: #eef3f7;
+      --border: #d4dee7;
+    }
+
+    * { box-sizing: border-box; }
+
     body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 24px;
-      color: #222;
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
     }
-    h1, h2 {
-      color: #146eb4;
+
+    main {
+      width: min(900px, calc(100% - 32px));
+      margin: 32px auto;
+      padding: clamp(24px, 5vw, 52px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 18px 50px rgba(23, 33, 43, 0.08);
     }
-    a {
-      color: #146eb4;
+
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 2.8rem); }
+    h2 { margin-top: 32px; font-size: 1.35rem; color: var(--accent); }
+    p, ul { margin: 12px 0; }
+    .updated { margin-top: 0; color: var(--muted); }
+    .summary {
+      margin: 24px 0;
+      padding: 16px 18px;
+      background: #f5f8fb;
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 3px solid #9eb9df; outline-offset: 3px; }
+
+    @media (max-width: 560px) {
+      main { width: 100%; margin: 0; border: 0; border-radius: 0; box-shadow: none; }
     }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for Work CountPad</h1>
+  <main>
+    <h1>Privacy Policy for Work Count Pad</h1>
+    <p class="updated"><strong>Last updated:</strong> August 18, 2026</p>
 
-  <p><strong>Last updated:</strong> June 23, 2026</p>
+    <p class="summary">
+      Work Count Pad does not require an account. Your counters, notes, prices, saved orders, and preferences are
+      maintained on your device. The free version may use Google AdMob, and an optional Premium purchase is handled by
+      Google Play.
+    </p>
 
-  <p>Thank you for using Work CountPad.</p>
+    <h2>Developer and privacy contact</h2>
+    <p>
+      Work Count Pad is provided by <strong>Eyens</strong>. Questions or privacy requests may be sent to
+      <a href="mailto:eyenseq@gmail.com">eyenseq@gmail.com</a>.
+    </p>
 
-  <p>This Privacy Policy explains how Work CountPad ("the App") handles information when you use the application.</p>
+    <h2>Information you enter in the app</h2>
+    <p>
+      Work Count Pad lets you create counters and may store counter names, short names, groups, notes, prices,
+      quantities, saved counter orders, report preferences, appearance choices, and Premium status.
+      This information is stored in the app's private storage on your device. Eyens does not operate a server that
+      receives this information.
+    </p>
+    <p>
+      If Android backup is enabled for your device, app preferences may be backed up to or transferred by Google's
+      Android backup services according to your device and Google account settings. Eyens cannot access those backups.
+    </p>
 
-  <h2>Information We Collect</h2>
-  <p>
-    Work CountPad does not require account creation and does not directly collect personal information such as your name,
-    email address, phone number, or physical address.
-  </p>
-  <p>Counter data and settings are stored locally on your device.</p>
+    <h2>Advertising and automatically handled data</h2>
+    <p>
+      The free version may display ads supplied by Google AdMob. The Google Mobile Ads SDK may automatically collect
+      and share the following data with Google and participating advertising partners for advertising, analytics,
+      service delivery, and fraud prevention:
+    </p>
+    <ul>
+      <li>IP address, which may be used to estimate general location;</li>
+      <li>app interactions, such as app launches, taps, and ad interactions;</li>
+      <li>diagnostic information, such as performance, launch timing, hangs, and energy use; and</li>
+      <li>device or account identifiers, including the Android advertising ID and app set ID when available.</li>
+    </ul>
+    <p>
+      Data handled by the Google Mobile Ads SDK is encrypted in transit. Premium users are not shown ads. For more
+      information, see
+      <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">Google's Mobile Ads data disclosure</a>,
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>, and
+      <a href="https://policies.google.com/technologies/partner-sites" rel="noopener noreferrer">how Google uses information from apps that use its services</a>.
+    </p>
 
-  <h2>Advertising</h2>
-  <p>Work CountPad may display advertisements provided by Google AdMob.</p>
-  <p>
-    Google and its partners may collect certain information automatically, including device identifiers, diagnostics,
-    and usage information, to provide and improve advertising services.
-  </p>
-  <p>
-    For more information, please review Google's Privacy Policy:
-    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
-  </p>
+    <h2>Consent and privacy choices</h2>
+    <p>
+      Where required, Work Count Pad uses Google's User Messaging Platform to request and store advertising consent
+      choices before requesting ads. If Google requires an ongoing privacy-options entry point for your region, an
+      <strong>Ad Privacy Choices</strong> button appears in the app's Settings screen so you can review or withdraw
+      those choices.
+    </p>
 
-  <h2>In-App Purchases</h2>
-  <p>Work CountPad offers an optional one-time premium purchase through Google Play Billing.</p>
-  <p>
-    Payment transactions are processed by Google Play. The developer of Work CountPad does not receive or store your
-    payment information.
-  </p>
-  <p>
-    For more information, please review:
-    <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice">
-      Google Payments Privacy Notice
-    </a>
-  </p>
+    <h2>Google Play purchases</h2>
+    <p>
+      Work Count Pad offers an optional one-time Premium purchase through Google Play Billing. Google processes the
+      transaction and payment information. The app receives purchase and entitlement status so it can unlock Premium
+      features and restore a prior purchase. Eyens does not receive or store your full payment-card or bank-account
+      details. See the
+      <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" rel="noopener noreferrer">Google Payments Privacy Notice</a>.
+    </p>
 
-  <h2>Data Storage</h2>
-  <p>Counter values, report settings, and application preferences are stored locally on your device.</p>
-  <p>Work CountPad does not transmit this information to the developer.</p>
+    <h2>User-directed sharing</h2>
+    <p>
+      When you choose Copy or Share for a report, the app places report text on the Android clipboard or sends it to
+      the app or person you select. This transfer happens only after your action. The receiving app or service handles
+      the report under its own privacy practices.
+    </p>
 
-  <h2>Data Security</h2>
-  <p>
-    Information transmitted by Google services is encrypted in transit. The developer takes reasonable measures to
-    maintain the security of the application.
-  </p>
+    <h2>Data security</h2>
+    <p>
+      App-created data is kept in Android's private app storage. Data sent by the Google services described above is
+      encrypted in transit using modern transport security. No storage or transmission method can be guaranteed to be
+      completely secure, but the app limits collection to the functions described in this policy.
+    </p>
 
-  <h2>Children's Privacy</h2>
-  <p>Work CountPad is not directed toward children under the age of 13.</p>
+    <h2>Retention and deletion</h2>
+    <p>
+      Locally stored app data remains until you edit it, clear Work Count Pad's storage in Android Settings, or
+      uninstall the app. Android backups may remain in your Google account according to Google's backup-retention
+      rules and may restore if you reinstall the app. You can manage or delete those backups through your Google and
+      Android backup settings. Data handled by Google for advertising or purchases is retained under Google's policies.
+    </p>
+    <p>
+      Work Count Pad does not provide user accounts, so there is no account to delete. You may contact Eyens at the
+      address above if you have a privacy question.
+    </p>
 
-  <h2>Third-Party Services</h2>
-  <p>Work CountPad may use the following third-party services:</p>
-  <ul>
-    <li>Google AdMob</li>
-    <li>Google Play Billing</li>
-    <li>Google Play Services</li>
-  </ul>
-  <p>
-    These services may collect information in accordance with their own privacy policies.
-  </p>
-  <p>
-    Google Privacy Policy:
-    <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
-  </p>
+    <h2>Children's privacy</h2>
+    <p>
+      Work Count Pad is a general-audience productivity tool and is not directed to children under 13. Eyens does not
+      knowingly collect personal information directly from children.
+    </p>
 
-  <h2>Changes to This Privacy Policy</h2>
-  <p>
-    This Privacy Policy may be updated from time to time. Any changes will be reflected by updating the
-    "Last updated" date above.
-  </p>
-
-  <h2>Contact</h2>
-  <p><strong>Developer:</strong> Eyens</p>
-  <p><strong>Email:</strong> <a href="mailto:eyenseq@gmail.com">eyenseq@gmail.com</a></p>
-  <p>If you have any questions regarding this Privacy Policy, please contact the developer at the email address above.</p>
+    <h2>Changes to this policy</h2>
+    <p>
+      This policy may be revised when the app, its service providers, or legal requirements change. The current version
+      will remain available at this URL and the date above will be updated.
+    </p>
+  </main>
 </body>
 </html>
+
